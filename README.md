@@ -1,10 +1,10 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:24283b,100:7aa2f7&height=180&section=header&text=Lokendra%20Singh%20Dhami&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20%2F%20ML%20%7C%20Full--Stack%20Builder%20%7C%20Learning%20in%20Public&descAlignY=58&descAlign=50&descSize=16&descColor=c0caf5" alt="Lokendra Singh Dhami banner" />
+
 <div align="center">
 
 <br/>
 
-## 👋 Hey, I'm Lokendra Singh Dhami
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=CS+Student+%F0%9F%A7%A0+AI%2FML+Enthusiast;Full-Stack+Builder+%F0%9F%9A%80;Learning+in+Public+%F0%9F%93%82;Building+Things+That+Think+%E2%9C%A8" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=560&lines=CS+Student+%F0%9F%A7%A0+AI%2FML+Enthusiast;Full-Stack+Builder+%F0%9F%9A%80;Learning+in+Public+%F0%9F%93%82;Building+Things+That+Think+%E2%9C%A8" alt="Typing tagline" />
 
 <br/>
 
@@ -31,6 +31,12 @@ I'm a **Computer Science student** who loves turning theory into working softwar
 | 💡 **Currently exploring** | LLMs from first principles, autograd internals, clean mobile architecture |
 | 🛠️ **Building with** | PyTorch, Django, Flutter, Flask, Java, SQLite |
 | 📌 **Motto** | *Ship it, break it, understand it, make it better.* |
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2400&pause=1200&color=9ECE6A&center=true&vCenter=true&width=560&lines=Currently+building%3A+Flutter%20e--commerce+%F0%9F%9B%8D%EF%B8%8F;Currently+learning%3A+Transformers+%26+GPT+internals+%F0%9F%A7%A0;Always+open+to+collaborate+%F0%9F%A4%9D" alt="Now typing" />
+
+</div>
 
 ---
 
@@ -123,6 +129,18 @@ Autograd &amp; neural nets from scratch, plus EDA notebooks on health, heart &am
 
 ---
 
+## 🐍 Animated Contribution Snake
+
+*Powered by my daily GitHub commits — updates automatically every day.*
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lokendradhami967-a11y/lokendradhami967-a11y/main/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lokendradhami967-a11y/lokendradhami967-a11y/main/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/lokendradhami967-a11y/lokendradhami967-a11y/main/output/github-contribution-grid-snake.svg" />
+</picture>
+
+---
+
 ## 📈 My GitHub Pulse
 
 <div align="center">
@@ -139,6 +157,7 @@ Autograd &amp; neural nets from scratch, plus EDA notebooks on health, heart &am
 [![Followers](https://img.shields.io/github/followers/lokendradhami967-a11y?style=for-the-badge&logo=github&color=7AA2F7)](https://github.com/lokendradhami967-a11y?tab=followers)
 [![Following](https://img.shields.io/github/following/lokendradhami967-a11y?style=for-the-badge&logo=github&color=9ECE6A)](https://github.com/lokendradhami967-a11y?tab=following)
 [![Repos](https://img.shields.io/badge/dynamic/json?color=BB9AF7&label=Public%20Repos&query=$.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Flokendradhami967-a11y&style=for-the-badge&logo=github)](https://github.com/lokendradhami967-a11y?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=lokendradhami967-a11y&label=Profile%20Views&color=7aa2f7&style=for-the-badge)](https://github.com/lokendradhami967-a11y)
 
 </div>
 
