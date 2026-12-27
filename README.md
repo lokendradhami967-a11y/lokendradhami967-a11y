@@ -46,39 +46,77 @@ I'm a **Computer Science student** who loves turning theory into working softwar
 
 ## 🌟 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/lokendradhami967-a11y/Queen"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokendradhami967-a11y&repo=Queen&theme=tokyo-night&hide_border=true&show_owner=true" alt="Queen" /></a>
-<a href="https://github.com/lokendradhami967-a11y/PEAK"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokendradhami967-a11y&repo=PEAK&theme=tokyo-night&hide_border=true&show_owner=true" alt="PEAK" /></a>
+<a href="https://github.com/lokendradhami967-a11y/Queen"><img src="https://img.shields.io/badge/Queen-Flutter%20E--Commerce-02569B?logo=flutter&logoColor=white&style=for-the-badge" alt="Queen" /></a><br/>
+Customer &amp; admin flows: catalog, cart, checkout, orders, addresses &amp; REST-ready API layer.<br/>
+<sub>`Flutter` · `Dart` · `material_ui`</sub>
 
-<a href="https://github.com/lokendradhami967-a11y/giga"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokendradhami967-a11y&repo=giga&theme=tokyo-night&hide_border=true&show_owner=true" alt="Giga" /></a>
-<a href="https://github.com/lokendradhami967-a11y/TukTuk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokendradhami967-a11y&repo=TukTuk&theme=tokyo-night&hide_border=true&show_owner=true" alt="TukTuk" /></a>
+</td>
+<td width="50%" valign="top">
 
-<a href="https://github.com/lokendradhami967-a11y/Hunter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokendradhami967-a11y&repo=Hunter&theme=tokyo-night&hide_border=true&show_owner=true" alt="Hunter" /></a>
-<a href="https://github.com/lokendradhami967-a11y/Maount"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lokendradhami967-a11y&repo=Maount&theme=tokyo-night&hide_border=true&show_owner=true" alt="Maount" /></a>
+<a href="https://github.com/lokendradhami967-a11y/PEAK"><img src="https://img.shields.io/badge/PEAK%20Atelier-Django%20Storefront-092E20?logo=django&logoColor=white&style=for-the-badge" alt="PEAK Atelier" /></a><br/>
+Luxury storefront with categories, guest &amp; user carts, promo codes, checkout &amp; dark editorial UI.<br/>
+<sub>`Django` · `Bootstrap` · `SQLite`</sub>
 
-</div>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/lokendradhami967-a11y/giga"><img src="https://img.shields.io/badge/Giga-Social%20API%20%2B%20App-092E20?logo=django&logoColor=white&style=for-the-badge" alt="Giga" /></a><br/>
+JWT auth, posts, one-reaction rule, friend requests &amp; direct chat — with 13 automated tests.<br/>
+<sub>`Django` · `JWT` · `REST`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/lokendradhami967-a11y/TukTuk"><img src="https://img.shields.io/badge/TukTuk-AI%20Chatbot-412991?logo=openai&logoColor=white&style=for-the-badge" alt="TukTuk" /></a><br/>
+Conversational AI web app for learning &amp; brainstorming, powered by Flask and OpenAI.<br/>
+<sub>`Flask` · `OpenAI` · `JavaScript`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/lokendradhami967-a11y/Hunter"><img src="https://img.shields.io/badge/Hunter-GPT%20from%20Scratch-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge" alt="Hunter" /></a><br/>
+Character-level tokenization, training loop &amp; a Bigram Language Model built from the ground up.<br/>
+<sub>`Python` · `PyTorch` · `LLM`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/lokendradhami967-a11y/Maount"><img src="https://img.shields.io/badge/Maount-Deep%20Learning%20Lab-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge" alt="Maount" /></a><br/>
+Autograd &amp; neural nets from scratch, plus EDA notebooks on health, heart &amp; insurance data.<br/>
+<sub>`PyTorch` · `NumPy` · `Seaborn`</sub>
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>📂 Explore all 19 repositories — AI/ML labs & Java DSA</b></summary>
+<summary><b>📂 Explore all 19 repositories — AI/ML labs &amp; Java DSA</b></summary>
 
 <br/>
 
 **AI / ML Notebook Labs**
-- [MilkyWay](https://github.com/lokendradhami967-a11y/MilkyWay) — n-gram & neural language models (makemore series)
+- [MilkyWay](https://github.com/lokendradhami967-a11y/MilkyWay) — n-gram &amp; neural language models (makemore series)
 - [Dino](https://github.com/lokendradhami967-a11y/Dino) — classical ML: regression, SVM, KNN, trees
-- [Dodo](https://github.com/lokendradhami967-a11y/Dodo) — NLP, GPT, ensembles & tabular ML datasets
+- [Dodo](https://github.com/lokendradhami967-a11y/Dodo) — NLP, GPT, ensembles &amp; tabular ML datasets
 
-**Web & AI Integrations**
+**Web &amp; AI Integrations**
 - [geni](https://github.com/lokendradhami967-a11y/geni) — secure AI chat widget for any website
 - [kite](https://github.com/lokendradhami967-a11y/kite) — Flask notes app with authentication
 
 **Java DSA Practice**
 - [oxy](https://github.com/lokendradhami967-a11y/oxy) — stacks, queues, hashing
-- [max](https://github.com/lokendradhami967-a11y/max) — BFS, DFS, graphs & all-paths
+- [max](https://github.com/lokendradhami967-a11y/max) — BFS, DFS, graphs &amp; all-paths
 - [nitron](https://github.com/lokendradhami967-a11y/nitron) — linked list
 - [Moon](https://github.com/lokendradhami967-a11y/Moon) — binary trees
-- [Anthro](https://github.com/lokendradhami967-a11y/Anthro) — arrays & recursion
+- [Anthro](https://github.com/lokendradhami967-a11y/Anthro) — arrays &amp; recursion
 - [Nebula](https://github.com/lokendradhami967-a11y/Nebula) — patterns + local Ollama chat
 
 </details>
@@ -89,8 +127,8 @@ I'm a **Computer Science student** who loves turning theory into working softwar
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=lokendradhami967-a11y&show_icons=true&theme=tokyo-night&hide_border=true&include_all_commits=true&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lokendradhami967-a11y&layout=compact&theme=tokyo-night&hide_border=true&title_color=7AA2F7&text_color=C0CAF5" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lokendradhami967-a11y&theme=tokyo-night" alt="Profile Details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lokendradhami967-a11y&theme=tokyo-night" alt="Repositories per Language" />
 
 <br/>
 
@@ -98,7 +136,9 @@ I'm a **Computer Science student** who loves turning theory into working softwar
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lokendradhami967-a11y&theme=github-compact&hide_border=true&cur_month_only=false" alt="Activity Graph" />
+[![Followers](https://img.shields.io/github/followers/lokendradhami967-a11y?style=for-the-badge&logo=github&color=7AA2F7)](https://github.com/lokendradhami967-a11y?tab=followers)
+[![Following](https://img.shields.io/github/following/lokendradhami967-a11y?style=for-the-badge&logo=github&color=9ECE6A)](https://github.com/lokendradhami967-a11y?tab=following)
+[![Repos](https://img.shields.io/badge/dynamic/json?color=BB9AF7&label=Public%20Repos&query=$.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Flokendradhami967-a11y&style=for-the-badge&logo=github)](https://github.com/lokendradhami967-a11y?tab=repositories)
 
 </div>
 
@@ -106,12 +146,12 @@ I'm a **Computer Science student** who loves turning theory into working softwar
 
 ## 🗺️ Learning Roadmap
 
-- [x] Java data structures & algorithms
-- [x] Python, Django & Flask full-stack apps
-- [x] Classical ML & data visualization
-- [x] Neural networks, autograd & language models from scratch
-- [ ] Transformer internals & full GPT training
-- [ ] Cloud deployment & production-grade backend systems
+- [x] Java data structures &amp; algorithms
+- [x] Python, Django &amp; Flask full-stack apps
+- [x] Classical ML &amp; data visualization
+- [x] Neural networks, autograd &amp; language models from scratch
+- [ ] Transformer internals &amp; full GPT training
+- [ ] Cloud deployment &amp; production-grade backend systems
 - [ ] Open-source contributions
 
 ---
@@ -129,6 +169,6 @@ I'm a **Computer Science student** who loves turning theory into working softwar
 
 ### ⭐ Stars fuel the late-night builds — thank you!
 
-*Lokendra Singh Dhami · Built with curiosity & caffeine ☕*
+*Lokendra Singh Dhami · Built with curiosity &amp; caffeine ☕*
 
 </div>
