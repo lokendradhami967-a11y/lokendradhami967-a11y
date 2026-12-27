@@ -52,14 +52,14 @@ I'm a **Computer Science student** who loves turning theory into working softwar
 
 <a href="https://github.com/lokendradhami967-a11y/Queen"><img src="https://img.shields.io/badge/Queen-Flutter%20E--Commerce-02569B?logo=flutter&logoColor=white&style=for-the-badge" alt="Queen" /></a><br/>
 Customer &amp; admin flows: catalog, cart, checkout, orders, addresses &amp; REST-ready API layer.<br/>
-<sub>`Flutter` · `Dart` · `material_ui`</sub>
+<sub><code>Flutter</code> · <code>Dart</code> · <code>material_ui</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/lokendradhami967-a11y/PEAK"><img src="https://img.shields.io/badge/PEAK%20Atelier-Django%20Storefront-092E20?logo=django&logoColor=white&style=for-the-badge" alt="PEAK Atelier" /></a><br/>
 Luxury storefront with categories, guest &amp; user carts, promo codes, checkout &amp; dark editorial UI.<br/>
-<sub>`Django` · `Bootstrap` · `SQLite`</sub>
+<sub><code>Django</code> · <code>Bootstrap</code> · <code>SQLite</code></sub>
 
 </td>
 </tr>
@@ -68,14 +68,14 @@ Luxury storefront with categories, guest &amp; user carts, promo codes, checkout
 
 <a href="https://github.com/lokendradhami967-a11y/giga"><img src="https://img.shields.io/badge/Giga-Social%20API%20%2B%20App-092E20?logo=django&logoColor=white&style=for-the-badge" alt="Giga" /></a><br/>
 JWT auth, posts, one-reaction rule, friend requests &amp; direct chat — with 13 automated tests.<br/>
-<sub>`Django` · `JWT` · `REST`</sub>
+<sub><code>Django</code> · <code>JWT</code> · <code>REST</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/lokendradhami967-a11y/TukTuk"><img src="https://img.shields.io/badge/TukTuk-AI%20Chatbot-412991?logo=openai&logoColor=white&style=for-the-badge" alt="TukTuk" /></a><br/>
 Conversational AI web app for learning &amp; brainstorming, powered by Flask and OpenAI.<br/>
-<sub>`Flask` · `OpenAI` · `JavaScript`</sub>
+<sub><code>Flask</code> · <code>OpenAI</code> · <code>JavaScript</code></sub>
 
 </td>
 </tr>
@@ -84,14 +84,14 @@ Conversational AI web app for learning &amp; brainstorming, powered by Flask and
 
 <a href="https://github.com/lokendradhami967-a11y/Hunter"><img src="https://img.shields.io/badge/Hunter-GPT%20from%20Scratch-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge" alt="Hunter" /></a><br/>
 Character-level tokenization, training loop &amp; a Bigram Language Model built from the ground up.<br/>
-<sub>`Python` · `PyTorch` · `LLM`</sub>
+<sub><code>Python</code> · <code>PyTorch</code> · <code>LLM</code></sub>
 
 </td>
 <td width="50%" valign="top">
 
 <a href="https://github.com/lokendradhami967-a11y/Maount"><img src="https://img.shields.io/badge/Maount-Deep%20Learning%20Lab-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge" alt="Maount" /></a><br/>
 Autograd &amp; neural nets from scratch, plus EDA notebooks on health, heart &amp; insurance data.<br/>
-<sub>`PyTorch` · `NumPy` · `Seaborn`</sub>
+<sub><code>PyTorch</code> · <code>NumPy</code> · <code>Seaborn</code></sub>
 
 </td>
 </tr>
